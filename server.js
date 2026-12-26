@@ -85,7 +85,6 @@ function download(url, start, duration, out) {
       "--quiet",
       "--download-sections",
       `*${clock(start)}-${clock(start + duration)}`,
-      "--force-keyframes-at-cuts",
       "-f",
       "bv*[height<=720][ext=mp4]+ba[ext=m4a]/b[height<=720]/b",
       "--js-runtimes",
